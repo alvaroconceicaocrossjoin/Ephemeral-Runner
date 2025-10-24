@@ -1,0 +1,11 @@
+name: Test Self-hosted Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: [self-hosted, k3s]
+
+    steps:
+      - run: echo "Hello from k3s runner!"
